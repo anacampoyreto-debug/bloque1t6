@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Unit 5 · Block 1 · START</title>
+<style>
+body{font-family:Arial;background:#f7f4ff;margin:0;padding:20px}
+.card{background:white;border-radius:15px;padding:20px;margin-bottom:20px;box-shadow:0 5px 15px rgba(0,0,0,0.1)}
+h2{color:#5b21b6}
+button{background:#7c3aed;color:white;border:none;padding:10px 15px;border-radius:10px;cursor:pointer;margin-top:5px}
+input{padding:10px;width:100%;margin-top:10px;border-radius:8px;border:1px solid #ccc}
+.correct{color:green}
+.incorrect{color:red}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+<h2>🔥 BLOCK 1: START SPEAKING</h2>
+<p>👉 Do you like shopping?</p>
+
+<p><b>Pronunciation:</b> du yu laik SHOP-ing</p>
+<button onclick="speak('Do you like shopping?')">🔊 SPEAK</button>
+
+<input id="q1" placeholder="Write your answer...">
+</div>
+
+<div class="card">
+<p>👉 What did you buy last week?</p>
+
+<p><b>Pronunciation:</b> uot did yu bai last uik</p>
+<button onclick="speak('What did you buy last week?')">🔊 SPEAK</button>
+
+<input id="q2" placeholder="Write your answer...">
+</div>
+
+<div class="card">
+<h2>🎯 MINI CHALLENGE</h2>
+<p>Complete:</p>
+
+<p>I like shopping because ______</p>
+<p><b>Pronunciation:</b> ai laik SHOP-ing bi-cos</p>
+<button onclick="speak('I like shopping because')">🔊 SPEAK</button>
+
+<input id="q3">
+</div>
+
+<div class="card">
+<h2>⚡ REAL SITUATION</h2>
+<p>👉 You are in a shop</p>
+
+<p>Can you help me?</p>
+<p><b>Pronunciation:</b> kan yu HELP mi</p>
+<button onclick="speak('Can you help me?')">🔊 SPEAK</button>
+
+<p>I am looking for a jacket</p>
+<p><b>Pronunciation:</b> ai am LUK-ing for a YA-ket</p>
+<button onclick="speak('I am looking for a jacket')">🔊 SPEAK</button>
+</div>
+
+<div class="card">
+<h2>🧠 THINK FAST (LEVEL UP)</h2>
+<p>Say this sentence:</p>
+
+<p>I like shopping because it is relaxing</p>
+<p><b>Pronunciation:</b> ai laik SHOP-ing bi-cos it is ri-LAK-sing</p>
+<button onclick="speak('I like shopping because it is relaxing')">🔊 SPEAK</button>
+</div>
+
+<div class="card">
+<h2>🏆 FINAL TASK</h2>
+<p>Speak for 30 seconds:</p>
+
+<p>👉 Do you like shopping? What do you buy?</p>
+
+<p><b>Pronunciation help:</b><br>
+du yu laik SHOP-ing<br>
+uot du yu bai
+</p>
+
+<button onclick="speak('Do you like shopping? What do you buy?')">🔊 SPEAK</button>
+</div>
+
+<script>
+function speak(text){
+  let speech = new SpeechSynthesisUtterance(text);
+  speech.lang = "en-GB";
+  speech.rate = 0.9;
+  window.speechSynthesis.speak(speech);
+}
+</script>
+
+</body>
+</html>
